@@ -1,8 +1,12 @@
 :root {
   color-scheme: light;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", sans-serif;
-  color: #24364b;
-  background: #f3f7fb;
+  color: #422d2d;
+  background: #fff7f5;
+  --color-accent: #b8323c;
+  --color-accent-hover: #962832;
+  --color-accent-soft: #fff0ee;
+  --color-border: #eed9d7;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
 }
@@ -21,12 +25,12 @@ body {
 header {
   padding: 1.5rem max(1.5rem, calc((100% - 1120px) / 2));
   background: #fff;
-  border-bottom: 1px solid #dce7f1;
+  border-bottom: 1px solid var(--color-border);
 }
 
 h1 {
   margin: 0;
-  color: #234f78;
+  color: var(--color-accent);
   font-size: 1.5rem;
   font-weight: 700;
 }
@@ -44,9 +48,9 @@ section {
   min-width: 0;
   padding: 1.5rem;
   background: #fff;
-  border: 1px solid #dce7f1;
+  border: 1px solid var(--color-border);
   border-radius: 12px;
-  box-shadow: 0 4px 14px rgb(35 79 120 / 5%);
+  box-shadow: 0 4px 14px rgb(126 35 42 / 5%);
 }
 
 section:first-child {
@@ -61,7 +65,7 @@ section:nth-child(3) {
 
 h2 {
   margin: 0 0 1.25rem;
-  color: #315d83;
+  color: #82343a;
   font-size: 1.125rem;
 }
 
@@ -72,27 +76,29 @@ form p {
 label {
   display: block;
   margin-bottom: 0.4rem;
-  color: #354b61;
+  color: #513b3c;
   font-size: 0.95rem;
   font-weight: 600;
 }
 
 input,
+textarea,
 select {
   width: 100%;
   min-height: 2.9rem;
   padding: 0.65rem 0.8rem;
-  color: #24364b;
+  color: #422d2d;
   font: inherit;
-  background: #fbfdff;
-  border: 1px solid #c8d7e5;
+  background: #fffdfc;
+  border: 1px solid #ddc7c5;
   border-radius: 7px;
 }
 
 input:focus,
+textarea:focus,
 select:focus {
-  border-color: #4b8fc5;
-  outline: 3px solid rgb(75 143 197 / 18%);
+  border-color: var(--color-accent);
+  outline: 3px solid rgb(184 50 60 / 16%);
 }
 
 button {
@@ -101,7 +107,7 @@ button {
   color: #fff;
   font: inherit;
   font-weight: 600;
-  background: #397eae;
+  background: var(--color-accent);
   border: 0;
   border-radius: 7px;
   cursor: pointer;
@@ -109,16 +115,16 @@ button {
 }
 
 button:hover {
-  background: #2d6792;
+  background: var(--color-accent-hover);
 }
 
 button:focus-visible {
-  outline: 3px solid rgb(75 143 197 / 35%);
+  outline: 3px solid rgb(184 50 60 / 35%);
   outline-offset: 2px;
 }
 
 output {
-  color: #234f78;
+  color: var(--color-accent);
   font-size: 1.75rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
@@ -131,7 +137,7 @@ section:nth-child(2) p {
 #app-status {
   grid-column: 1 / -1;
   margin: 0;
-  color: #315d83;
+  color: #82343a;
 }
 
 table {
@@ -143,19 +149,19 @@ table {
 th,
 td {
   padding: 0.85rem 0.75rem;
-  border-bottom: 1px solid #e4edf5;
+  border-bottom: 1px solid #f0e2e0;
 }
 
 th {
-  color: #315d83;
+  color: #82343a;
   font-size: 0.9rem;
   font-weight: 600;
-  background: #f2f7fb;
+  background: var(--color-accent-soft);
 }
 
 td[colspan] {
   padding: 1.25rem 0.75rem;
-  color: #73869a;
+  color: #927d7e;
   text-align: center;
 }
 
@@ -183,6 +189,6 @@ td[colspan] {
   }
 
   table {
-    min-width: 480px;
+    min-width: 560px;
   }
 }
